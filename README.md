@@ -8,6 +8,7 @@ Situs ini statis (HTML + CSS, tanpa proses build) dan dideploy ke GitHub Pages o
 
 - `index.html`: seluruh halaman, termasuk CSS dan JavaScript (inline)
 - `assets/fonts/`: font Plus Jakarta Sans dan Inter (lisensi SIL OFL), di-host sendiri
+- `assets/logo.svg`: logo (vektor, merah #E31B23 dan hitam)
 - `assets/og.png`: gambar pratinjau saat link dibagikan
 - `assets/favicon.svg`: ikon tab browser
 - `CNAME`: domain kustom

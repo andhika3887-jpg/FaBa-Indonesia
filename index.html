@@ -72,7 +72,7 @@ img,svg{display:block}
 .site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--primary),var(--teal));display:grid;place-items:center;color:#fff;flex:none}
+.brand-mark{display:block;flex:none;width:36px;height:44px}
 .brand-text{display:flex;flex-direction:column;gap:1px}
 .brand-text strong{font-family:var(--font-head);font-size:1.06rem;letter-spacing:.2px}
 .brand-text span{font-size:.74rem;color:var(--muted)}
@@ -284,9 +284,7 @@ img,svg{display:block}
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="brand" href="#beranda" aria-label="FaBa Indonesia, beranda">
-      <span class="brand-mark">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M5 21V11l5 4V11l5 4V8h4v13"></path><path d="M9 7V4h2v3"></path></svg>
-      </span>
+      <img class="brand-mark" src="assets/logo.svg" alt="" width="36" height="44">
       <span class="brand-text">
         <strong>FaBa Indonesia</strong>
         <span>Fly Ash &amp; Bottom Ash Indonesia</span>
