@@ -103,10 +103,6 @@ img,svg{display:block}
 .btn-primary:hover{background:var(--primary-dark);transform:translateY(-1px)}
 .btn-ghost{background:var(--surface);color:var(--primary-dark);border-color:var(--line)}
 .btn-ghost:hover{border-color:var(--primary);background:var(--primary-soft)}
-.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.hstat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow-sm)}
-.hstat strong{display:block;font-family:var(--font-head);font-size:1.25rem;color:var(--primary-dark)}
-.hstat span{font-size:.78rem;color:var(--muted)}
 .hero-visual{position:relative}
 .hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 18px 34px rgba(16,35,58,.14))}
 .float-chip{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow-md);padding:10px 14px;display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:600}
@@ -171,12 +167,6 @@ img,svg{display:block}
 .tag.c{background:var(--amber-soft);color:#8a5a0c}
 
 /* Statistik */
-.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.stat-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm);text-align:center}
-.stat-card .big{font-family:var(--font-head);font-size:clamp(1.8rem,3vw,2.5rem);font-weight:800;color:var(--primary-dark);margin-bottom:8px}
-.stat-card .big .unit{font-size:1rem;font-weight:600;color:var(--teal)}
-.stat-card p{font-size:.88rem;color:var(--muted)}
-.stat-card .src{display:block;margin-top:12px;font-size:.74rem;color:#7b93a8}
 
 /* Pemanfaatan */
 .use-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -254,7 +244,7 @@ img,svg{display:block}
 /* ============ Responsive ============ */
 @media(max-width:960px){
   .hero-grid{grid-template-columns:1fr;gap:36px}
-  .cards-3,.stats-grid{grid-template-columns:1fr 1fr}
+  .cards-3{grid-template-columns:1fr 1fr}
   .use-grid{grid-template-columns:1fr 1fr}
   .ban-grid{grid-template-columns:1fr 1fr}
   .news-grid{grid-template-columns:1fr 1fr}
@@ -271,8 +261,7 @@ img,svg{display:block}
   .nav-cta{display:none}
 }
 @media(max-width:640px){
-  .cards-3,.stats-grid,.use-grid,.news-grid,.ban-grid,.process{grid-template-columns:1fr}
-  .hero-stats{grid-template-columns:1fr 1fr}
+  .cards-3,.use-grid,.news-grid,.ban-grid,.process{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr}
   .cmp-row{grid-template-columns:1fr;gap:4px}
 }
@@ -320,11 +309,6 @@ img,svg{display:block}
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
         </a>
         <a class="btn btn-ghost" href="#regulasi"><span>Dasar Regulasi</span></a>
-      </div>
-      <div class="hero-stats">
-        <div class="hstat"><strong>1,2 Juta Ton</strong><span>FABA dikelola PLN Nusantara Power pada 2024</span></div>
-        <div class="hstat"><strong>±100%</strong><span>FABA dari 20 PLTU di empat pulau dimanfaatkan</span></div>
-        <div class="hstat"><strong>100%</strong><span>Pasir pada bata ringan dapat digantikan fly ash</span></div>
       </div>
     </div>
     <div class="hero-visual">
@@ -516,51 +500,8 @@ img,svg{display:block}
   </div>
 </section>
 
-<!-- ===== Statistik ===== -->
-<section class="section" id="statistik">
-  <div class="container">
-    <div class="sec-head reveal in">
-      <span class="eyebrow">Angka Penting</span>
-      <h2>Seberapa Besar Peluang Pemanfaatannya?</h2>
-      <p>Data ringkas dari siaran pers resmi dan publikasi teknis yang dikutip pada bagian rujukan.</p>
-    </div>
-    <div class="stats-grid">
-      <div class="stat-card reveal in">
-        <div class="big"><span data-count="1.2" data-decimals="1">1,2</span><span class="unit"> juta ton</span></div>
-        <p>FABA dikelola PLN Nusantara Power pada 2024: 1,0 juta ton produksi tahun berjalan dan 0,2 juta ton sisa tahun sebelumnya.</p>
-        <span class="src">Sumber: PLN Nusantara Power, 14 Mar 2025</span>
-      </div>
-      <div class="stat-card reveal in">
-        <div class="big"><span class="unit">±</span><span data-count="100">100</span><span class="unit"> %</span></div>
-        <p>Hampir seluruh FABA dari 20 PLTU yang tersebar di Jawa, Sulawesi, Kalimantan, dan Sumatera telah dimanfaatkan untuk kebutuhan konstruksi.</p>
-        <span class="src">Sumber: PLN Nusantara Power, 14 Mar 2025</span>
-      </div>
-      <div class="stat-card reveal in">
-        <div class="big"><span data-count="19">19</span><span class="unit"> unit</span></div>
-        <p>PLTU yang hasil uji TCLP dan LD50 FABA-nya memenuhi baku mutu, menjadi salah satu dasar status non-B3 FABA PLTU.</p>
-        <span class="src">Sumber: KLHK &amp; Kementerian ESDM, 15 Mar 2021</span>
-      </div>
-      <div class="stat-card reveal in">
-        <div class="big"><span data-count="100">100</span><span class="unit"> %</span></div>
-        <p>Pada produk dinding bata ringan, fly ash dapat menggantikan seluruh pasir.</p>
-        <span class="src">Sumber: PLN Nusantara Power, 14 Mar 2025</span>
-      </div>
-      <div class="stat-card reveal in">
-        <div class="big"><span data-count="1500">1.500</span><span class="unit"> batako</span></div>
-        <p>Rutilahu berbahan FABA di Kabupaten Tuban memanfaatkan 14 ton FABA untuk stabilisasi lahan dan campuran konstruksi, plus 1.500 batako berbasis FABA.</p>
-        <span class="src">Sumber: PLN NP UP Tanjung Awar-Awar, Feb 2025</span>
-      </div>
-      <div class="stat-card reveal in">
-        <div class="big"><span data-count="94">94</span><span class="unit"> %</span></div>
-        <p>Pemanfaatan FABA sebagai roadbase disebut berpotensi menyerap porsi terbesar total abu batu bara (rujukan studi PT AMNT dalam siaran pers KemenESDM).</p>
-        <span class="src">Sumber: Kementerian ESDM, 15 Mar 2021</span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ===== Pemanfaatan ===== -->
-<section class="section alt" id="pemanfaatan">
+<section class="section" id="pemanfaatan">
   <div class="container">
     <div class="sec-head reveal in">
       <span class="eyebrow">Ragam Pemanfaatan</span>
@@ -621,7 +562,7 @@ img,svg{display:block}
 </section>
 
 <!-- ===== Regulasi ===== -->
-<section class="section" id="regulasi">
+<section class="section alt" id="regulasi">
   <div class="container">
     <div class="sec-head reveal in">
       <span class="eyebrow">Regulasi &amp; Tata Kelola</span>
@@ -678,7 +619,7 @@ img,svg{display:block}
 </section>
 
 <!-- ===== Berita ===== -->
-<section class="section alt" id="berita">
+<section class="section" id="berita">
   <div class="container">
     <div class="sec-head reveal in">
       <span class="eyebrow">Kabar &amp; Rujukan</span>
@@ -734,7 +675,7 @@ img,svg{display:block}
 </section>
 
 <!-- ===== FAQ ===== -->
-<section class="section" id="faq">
+<section class="section alt" id="faq">
   <div class="container">
     <div class="sec-head reveal in">
       <span class="eyebrow">Tanya Jawab</span>
@@ -770,7 +711,7 @@ img,svg{display:block}
 </section>
 
 <!-- ===== Rujukan ===== -->
-<section class="section alt" id="rujukan">
+<section class="section" id="rujukan">
   <div class="container">
     <div class="sec-head reveal in">
       <span class="eyebrow">Sumber Terverifikasi</span>
@@ -893,34 +834,6 @@ img,svg{display:block}
     revealEls.forEach(function(el){ ro.observe(el); });
   } else {
     revealEls.forEach(function(el){ el.classList.add('in'); });
-  }
-
-  // Counter statistik
-  function animateCounter(el){
-    var target = parseFloat(el.getAttribute('data-count'));
-    var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
-    var duration = 1500;
-    var start = null;
-    function frame(now){
-      if(!start) start = now;
-      var p = Math.min((now - start) / duration, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      var val = target * eased;
-      el.textContent = decimals ? val.toFixed(decimals).replace('.', ',') : Math.round(val).toLocaleString('id-ID');
-      if(p < 1) requestAnimationFrame(frame);
-    }
-    requestAnimationFrame(frame);
-  }
-  var counters = document.querySelectorAll('[data-count]');
-  if('IntersectionObserver' in window){
-    var co = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){ animateCounter(e.target); co.unobserve(e.target); }
-      });
-    }, {threshold:.5});
-    counters.forEach(function(c){ co.observe(c); });
-  } else {
-    counters.forEach(animateCounter);
   }
 
   // FAQ accordion
