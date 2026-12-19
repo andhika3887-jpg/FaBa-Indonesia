@@ -23,10 +23,26 @@ python3 -m http.server 8000
 
 Settings → Pages → Build and deployment → Source: **GitHub Actions**.
 
-## Domain kustom
+## Domain kustom: fabaindonesia.com
 
-1. Buat file `CNAME` berisi nama domain, misalnya `faba.example.id`.
-2. Atur DNS di penyedia domain:
-   - Subdomain (`www` / `faba`): record `CNAME` ke `andhika3887-jpg.github.io`
-   - Domain utama: record `A` ke `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-3. Settings → Pages: isi Custom domain, lalu centang **Enforce HTTPS** setelah sertifikatnya aktif.
+File `CNAME` berisi `fabaindonesia.com` sebagai domain utama. `www.fabaindonesia.com` otomatis dialihkan ke sana oleh GitHub.
+
+Record DNS di penyedia domain:
+
+| Tipe  | Nama  | Nilai                       |
+|-------|-------|-----------------------------|
+| A     | @     | 185.199.108.153             |
+| A     | @     | 185.199.109.153             |
+| A     | @     | 185.199.110.153             |
+| A     | @     | 185.199.111.153             |
+| AAAA  | @     | 2606:50c0:8000::153         |
+| AAAA  | @     | 2606:50c0:8001::153         |
+| AAAA  | @     | 2606:50c0:8002::153         |
+| AAAA  | @     | 2606:50c0:8003::153         |
+| CNAME | www   | andhika3887-jpg.github.io   |
+
+Hapus record A/AAAA/CNAME lama untuk `@` dan `www` yang mengarah ke tempat lain (misalnya parkir domain dari registrar).
+
+Setelah DNS aktif: Settings → Pages → Custom domain `fabaindonesia.com`, lalu centang **Enforce HTTPS**.
+
+Disarankan juga memverifikasi domain di Settings akun GitHub → Pages → Verified domains, supaya domain ini tidak bisa dipakai repo orang lain.
