@@ -27,7 +27,9 @@ Settings → Pages → Build and deployment → Source: **GitHub Actions**.
 
 File `CNAME` berisi `fabaindonesia.com` sebagai domain utama. `www.fabaindonesia.com` otomatis dialihkan ke sana oleh GitHub.
 
-Record DNS di penyedia domain:
+Alur domain: **Hostinger** (registrar) → **Cloudflare** (DNS) → **GitHub Pages** (hosting).
+
+Nameserver domain di Hostinger diarahkan ke nameserver Cloudflare. Record di Cloudflare, semuanya **DNS only (awan abu-abu)**:
 
 | Tipe  | Nama  | Nilai                       |
 |-------|-------|-----------------------------|
@@ -41,7 +43,7 @@ Record DNS di penyedia domain:
 | AAAA  | @     | 2606:50c0:8003::153         |
 | CNAME | www   | andhika3887-jpg.github.io   |
 
-Hapus record A/AAAA/CNAME lama untuk `@` dan `www` yang mengarah ke tempat lain (misalnya parkir domain dari registrar).
+Jangan aktifkan proxy (awan oranye) sebelum GitHub selesai menerbitkan sertifikat HTTPS. Kalau nanti proxy dinyalakan, mode SSL Cloudflare harus **Full (strict)**, jangan **Flexible** karena menyebabkan redirect berulang.
 
 Setelah DNS aktif: Settings → Pages → Custom domain `fabaindonesia.com`, lalu centang **Enforce HTTPS**.
 
