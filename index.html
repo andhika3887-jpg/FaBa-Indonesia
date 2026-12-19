@@ -9,7 +9,14 @@
   <meta property="og:description" content="Regulasi, pemanfaatan, dan isu seputar FABA dari PLTU batu bara di Indonesia.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#1d1f21">
+  <meta property="og:image" content="https://fabaindonesia.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://fabaindonesia.com/">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -28,6 +35,7 @@
           <li><a href="#pemanfaatan">Pemanfaatan</a></li>
           <li><a href="#isu">Isu</a></li>
           <li><a href="#faq">FAQ</a></li>
+          <li><a href="#tentang">Tentang</a></li>
           <li><a href="#kontak">Kontak</a></li>
         </ul>
       </nav>
@@ -39,7 +47,7 @@
       <div class="wrap hero-grid">
         <div>
           <p class="eyebrow">Fly Ash &amp; Bottom Ash</p>
-          <h1>Sisa pembakaran batu bara, dari timbunan menjadi bahan bangunan.</h1>
+          <h1>Abu sisa batu bara: apa itu, bagaimana diatur, dan untuk apa dipakai.</h1>
           <p class="lede">
             Setiap PLTU batu bara menghasilkan abu. Sejak 2021, FABA dari PLTU tidak lagi
             digolongkan sebagai limbah B3 di Indonesia. Portal ini merangkum apa artinya,
@@ -50,12 +58,16 @@
             <a class="btn btn-ghost" href="#regulasi">Baca regulasinya</a>
           </div>
         </div>
-        <figure class="hero-figure" aria-hidden="true">
-          <div class="strata">
-            <span class="layer l1"><span class="layer-label"><em>Fly ash</em> · butir halus, terbawa gas buang</span></span>
-            <span class="layer l2"><span class="layer-label"><em>Bottom ash</em> · butir kasar, jatuh di dasar tungku</span></span>
-            <span class="layer l3">Batu bara</span>
-          </div>
+        <figure class="flow" aria-labelledby="flow-cap">
+          <figcaption id="flow-cap" class="flow-cap">Dari mana FABA berasal</figcaption>
+          <ol class="flow-steps">
+            <li class="flow-step"><span class="flow-n">1</span><div><strong>Batu bara</strong><span>dibakar di boiler PLTU</span></div></li>
+            <li class="flow-split">
+              <div class="flow-step fa"><span class="flow-n">2a</span><div><strong>Fly ash</strong><span>butir halus, terbawa gas buang, ditangkap penangkap debu</span></div></div>
+              <div class="flow-step ba"><span class="flow-n">2b</span><div><strong>Bottom ash</strong><span>butir kasar, jatuh ke dasar tungku</span></div></div>
+            </li>
+            <li class="flow-step end"><span class="flow-n">3</span><div><strong>Dimanfaatkan atau ditimbun</strong><span>sesuai ketentuan limbah non-B3</span></div></li>
+          </ol>
         </figure>
       </div>
     </section>
@@ -72,7 +84,7 @@
             <h3>Fly ash (abu terbang)</h3>
             <p>
               Partikel sangat halus yang terbawa gas buang, lalu ditangkap oleh penangkap debu
-              seperti <em>electrostatic precipitator</em>. Bagian terbesar dari total abu.
+              seperti <em>electrostatic precipitator</em>.
             </p>
             <p>
               Bersifat <strong>pozolan</strong>: bila bercampur kapur dan air, membentuk senyawa
@@ -149,9 +161,8 @@
           </li>
         </ol>
         <p class="note">
-          Ringkasan ini bukan nasihat hukum. Untuk keperluan perizinan, baca naskah resmi di
-          <a href="https://peraturan.go.id" rel="noopener">peraturan.go.id</a> atau JDIH
-          Kementerian Lingkungan Hidup.
+          Ringkasan ini bukan nasihat hukum. Untuk keperluan perizinan, baca naskah resminya.
+          Daftar dokumennya ada di bagian <a href="#sumber">Sumber</a>.
         </p>
       </div>
     </section>
@@ -265,7 +276,23 @@
       </div>
     </section>
 
-    <section id="kontak" class="section section-alt">
+    <section id="tentang" class="section section-alt">
+      <div class="wrap narrow">
+        <h2>Tentang FaBa Indonesia</h2>
+        <!-- TODO pengelola: ganti teks bertanda .isi dengan informasi sebenarnya sebelum di-merge -->
+        <p class="section-intro">
+          FaBa Indonesia adalah portal informasi tentang fly ash dan bottom ash di Indonesia.
+          Portal ini dikelola oleh <span class="isi">[nama pengelola: perusahaan, asosiasi, atau perorangan]</span>.
+        </p>
+        <dl class="about">
+          <div><dt>Tujuan</dt><dd><span class="isi">[mengapa portal ini dibuat]</span></dd></div>
+          <div><dt>Hubungan dengan industri</dt><dd><span class="isi">[misalnya: tidak ada / pengelola adalah pemanfaat FABA / pengelola terkait PLTU]</span></dd></div>
+          <div><dt>Koreksi</dt><dd>Temukan kesalahan? Kirim koreksi beserta sumbernya lewat email di bawah.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
       <div class="wrap narrow">
         <h2>Kontak</h2>
         <p class="section-intro">
@@ -276,12 +303,25 @@
         </p>
       </div>
     </section>
+
+    <section id="sumber" class="section section-alt sources">
+      <div class="wrap narrow">
+        <h2>Sumber</h2>
+        <ol>
+          <li>Peraturan Pemerintah Nomor 22 Tahun 2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup, termasuk Lampiran XIV.</li>
+          <li>Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 19 Tahun 2021 tentang Tata Cara Pengelolaan Limbah Nonbahan Berbahaya dan Beracun.</li>
+          <li>SNI 2460:2014, Spesifikasi abu terbang batubara dan pozolan alam mentah atau yang telah dikalsinasi untuk digunakan dalam beton.</li>
+          <li>ASTM C618, Standard Specification for Coal Fly Ash and Raw or Calcined Natural Pozzolan for Use in Concrete.</li>
+        </ol>
+        <p class="note">Naskah peraturan dapat dicari di <a href="https://peraturan.go.id" rel="noopener">peraturan.go.id</a> dan JDIH BPK. Standar SNI tersedia melalui BSN.</p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-row">
       <p>© <span id="year">2026</span> FaBa Indonesia</p>
-      <p>Informasi di situs ini bersifat umum dan bukan nasihat hukum atau teknis.</p>
+      <p>Informasi di situs ini bersifat umum dan bukan nasihat hukum atau teknis. <a href="#sumber">Sumber</a></p>
     </div>
   </footer>
 
