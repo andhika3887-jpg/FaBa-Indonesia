@@ -6,10 +6,13 @@ Situs ini statis (HTML + CSS, tanpa proses build) dan dideploy ke GitHub Pages o
 
 ## Struktur
 
-- `index.html`: seluruh halaman
-- `assets/style.css`: gaya tampilan
+- `index.html`: seluruh halaman, termasuk CSS dan JavaScript (inline)
+- `assets/fonts/`: font Plus Jakarta Sans dan Inter (lisensi SIL OFL), di-host sendiri
+- `assets/og.png`: gambar pratinjau saat link dibagikan
 - `assets/favicon.svg`: ikon tab browser
-- `CNAME`: domain kustom (dibuat setelah domainnya ditentukan)
+- `CNAME`: domain kustom
+
+Situs ini tidak memuat skrip, font, atau gambar dari pihak ketiga. Pertahankan begitu: jangan tempel ulang ekspor dari pembuat halaman yang menyisipkan skrip pelacak.
 
 ## Menjalankan secara lokal
 
