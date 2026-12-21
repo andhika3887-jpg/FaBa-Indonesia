@@ -24,15 +24,24 @@ apa pun. File yang sama disimpan di repo `FaBa-Indonesia` dan `FaBa-Indramayu`.
 
 ## 3. Situs utama (FaBa-Indonesia)
 
-- Statis: `index.html`, `assets/`, `pp22tahun2021/index.html`, `CNAME`.
+- Statis: `index.html`, `assets/`, `pp22tahun2021/index.html`, `uu30tahun2009/index.html`, `CNAME`.
 - **Penting:** `.github/workflows/pages.yml` hanya menyalin path yang didaftar
-  (`cp -r index.html assets pp22tahun2021 _site/`). Folder baru **wajib** ditambahkan
+  (`cp -r index.html assets pp22tahun2021 uu30tahun2009 _site/`). Folder baru **wajib** ditambahkan
   di sana, kalau tidak hasilnya 404 (pernah terjadi: PR #8 → diperbaiki PR #9).
 - `/pp22tahun2021/` berisi rangkuman PP 22/2021 (isi sudah dicek terhadap teks PP:
   Pasal 453, 466, 469, 515–517).
 - Semua sebutan "PP No. 22 Tahun 2021", "PP 22/2021", dan "PP No. 22/2021" di `index.html`
   ditautkan ke `pp22tahun2021/` dengan class `pp22-link` (7 tautan). Kartu `#pp22tahun2021` sudah dihapus (PR #10).
-- PR terakhir yang di-merge: #8, #9, #10.
+- `/uu30tahun2009/` berisi dossier "Posisi FABA dalam Arsitektur Hukum UU No. 30 Tahun 2009"
+  (dari file pemilik; Google Fonts dan Lucide dihapus, ikon jadi SVG inline). Sebutan "UU No. 30 Tahun 2009"
+  (timeline) dan "UU No. 30/2009" (catatan kaki) di `index.html` menaut ke sana (PR #12).
+  - UU 30/2009 **sudah diubah** oleh klaster ketenagalistrikan UU Cipta Kerja (UU 11/2020 → Perppu 2/2022 →
+    UU 6/2023). Isi dossier memakai naskah asli 2009, jadi di halaman ditambahkan "Catatan Perubahan".
+    Rumusan baru per pasal (terutama Pasal 5 kewenangan dan perizinan/IUPTL) **belum dicek**.
+  - Kutipan pasal **belum dicocokkan** dengan naskah resmi (JDIH ESDM diblokir dari sesi cloud).
+    Perlu PDF UU 30/2009 dari pemilik.
+- File catatan ini: `PortalWebFBIpart1.MD` + `CLAUDE.md` (satu baris `@PortalWebFBIpart1.MD`) di kedua repo (PR #11).
+- PR terakhir yang di-merge: #8, #9, #10, #11, #12.
 
 ## 4. Subdomain Indramayu (FaBa-Indramayu)
 
@@ -69,8 +78,10 @@ Pemilik menyatakan PLTU Indramayu sudah setuju terlibat.
 3. Menunggu data dari PLTU Indramayu (sedang dimintakan pemilik): tonase harian fly ash dan bottom ash,
    kimia dan kelas fly ash, TCLP/LD50, cakupan Persetujuan Lingkungan (Pasal 460), tipe boiler, harga FABA,
    biaya angkut, dan surat dukungan. Setelah data masuk, isi angka di deck dan kalkulator **dengan menyebut sumbernya**.
-4. Opsional: ubah tampilan `/rincian/` dan `og.png` ke palet hijau-emas.
-5. Branch `draft-paparan` di FaBa-Indramayu belum terhapus (proxy menolak). Pemilik dapat menghapusnya di GitHub.
+4. Verifikasi halaman `/uu30tahun2009/` terhadap naskah resmi UU 30/2009 dan perubahan UU Cipta Kerja
+   (lihat bagian 3). Setelah itu sesuaikan isi atau "Catatan Perubahan" bila ada pasal yang sudah berubah.
+5. Opsional: ubah tampilan `/rincian/` dan `og.png` ke palet hijau-emas.
+6. Branch `draft-paparan` di FaBa-Indramayu belum terhapus (proxy menolak). Pemilik dapat menghapusnya di GitHub.
 
 ## 6. Catatan teknis sesi cloud
 
