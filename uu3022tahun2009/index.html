@@ -1,0 +1,1721 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="briefing">
+  <meta name="description" content="Posisi fly ash dan bottom ash (FABA) dalam UU No. 30 Tahun 2009 tentang Ketenagalistrikan: pasal jembatan lingkungan hidup, perizinan, pengawasan, dan sanksi.">
+  <link rel="canonical" href="https://fabaindonesia.com/uu3022tahun2009/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <title>Posisi FABA dalam Arsitektur Hukum UU No. 30 Tahun 2009 tentang Ketenagalistrikan</title>
+  <style>
+    @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2") format("woff2")}
+    @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/plus-jakarta-sans-latin-600-normal.woff2") format("woff2")}
+    @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url("/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2")}
+    @font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/inter-latin-400-normal.woff2") format("woff2")}
+    @font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/inter-latin-500-normal.woff2") format("woff2")}
+    @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/inter-latin-600-normal.woff2") format("woff2")}
+    @font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("/assets/fonts/inter-latin-700-normal.woff2") format("woff2")}
+    .site-back{display:block;max-width:100%;padding:12px 20px;background:#17181a;color:#faf9f5;font:600 .9rem/1.4 "Inter",system-ui,sans-serif;text-decoration:none}
+    .site-back:hover{text-decoration:underline}
+    .site-back:focus-visible{outline:3px solid #f2b705;outline-offset:-3px}
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+      --surface-tag: #f5e6c4;
+      --surface-highlight: #faf5e4;
+      --surface-petrol-tint: #ebf2f5;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --border-secondary: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --on-secondary: #ffffff;
+      --tertiary: #785008;
+      --error: #b42318;
+      --on-error: #ffffff;
+      --error-tint: #fdf2f1;
+
+      /* Data series, in order of use */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+      --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-label: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --hairline: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Shared tokens */
+      --positive: #2b6e52;
+      --positive-tint: #eef5f1;
+      --warning: #785008;
+      --focus: #1f4e5f;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.125rem, 1.4rem + 2.8vw, 3.35rem);
+      --headline-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.15rem);
+      --subhead-size: clamp(1.125rem, 1.02rem + 0.5vw, 1.375rem);
+      --body-size: clamp(1.03125rem, 0.99rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset -- required on every artifact */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Briefing Dossier Treatments */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: 0.22rem 0.55rem;
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+      line-height: 1.2;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: var(--label-size);
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+    }
+
+    /* Headings & Typography */
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.08;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      line-height: 1.48;
+      color: var(--secondary);
+      margin: var(--space-md) 0 0;
+      max-width: 72ch;
+    }
+    .section-heading {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+    .section-deck {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 1.0625rem;
+      color: var(--secondary);
+      line-height: 1.5;
+      margin: 0 0 var(--space-lg);
+      max-width: 68ch;
+    }
+    .subhead {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs);
+    }
+    .prose {
+      max-width: 65ch;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .prose + .prose {
+      margin-top: var(--space-md);
+    }
+
+    /* Quick Jump Nav inside Header */
+    .briefing-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: var(--hairline);
+    }
+    .nav-jump {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      background: var(--surface-container-low);
+      border: 1px solid var(--border-secondary);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-jump:hover {
+      background: var(--surface-container);
+      border-color: var(--outline);
+    }
+    .nav-jump .index-num {
+      color: var(--secondary);
+    }
+
+    /* Figure Cards */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-lg);
+    }
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .figure-label {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: var(--label-size);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .figure-value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.5rem, 1.3rem + 0.8vw, 1.95rem);
+      line-height: 1.12;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+    }
+    .figure-note {
+      font-size: 0.875rem;
+      line-height: 1.45;
+      color: var(--on-surface-variant);
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+    }
+
+    /* Editorial Tags */
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--surface-tag);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      padding: 0.2rem 0.5rem;
+      border-radius: var(--rounded);
+      text-transform: uppercase;
+    }
+    .tag-petrol {
+      background: var(--surface-petrol-tint);
+      color: var(--secondary);
+    }
+    .tag-positive {
+      background: var(--positive-tint);
+      color: var(--positive);
+    }
+    .tag-error {
+      background: var(--error-tint);
+      color: var(--error);
+    }
+
+    /* Asymmetrical two-column editorial layout */
+    .editorial-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+    }
+    .aside-title {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+    .principle-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .principle-item {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: var(--space-sm);
+      align-items: baseline;
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--hairline);
+      font-size: 0.9375rem;
+    }
+    .principle-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    /* Section 02: Interactive Flow Architecture */
+    .flow-shell {
+      container-type: inline-size;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .flow-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .flow-steps {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .flow-step-btn {
+      width: 100%;
+      min-height: 54px;
+      text-align: left;
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: center;
+      cursor: pointer;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .flow-step-btn:hover {
+      background: var(--surface-container);
+    }
+    .flow-step-btn[aria-pressed="true"] {
+      background: var(--surface-highlight);
+      box-shadow: inset 4px 0 0 var(--primary-container), 0 0 0 1px var(--outline);
+    }
+    .flow-step-title {
+      font-weight: 600;
+      font-size: 0.96875rem;
+      line-height: 1.3;
+      display: block;
+    }
+    .flow-step-pasal {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      color: var(--secondary);
+      display: block;
+      margin-top: 2px;
+    }
+    .flow-connector {
+      display: flex;
+      align-items: center;
+      padding-left: var(--space-md);
+      height: 14px;
+    }
+    .flow-connector-line {
+      width: 1.5px;
+      height: 100%;
+      background: var(--outline-variant);
+    }
+    .flow-detail-panel {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .flow-quote {
+      background: var(--surface-container-low);
+      border-left: 3px solid var(--secondary);
+      padding: var(--space-sm) var(--space-md);
+      font-family: var(--font-headline);
+      font-style: italic;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .flow-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .flow-meta-box {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+    }
+
+    /* Section 03: Jurisdiction & Licensing Selector */
+    .control-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .seg-btn {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--border-secondary);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .seg-btn:hover {
+      background: var(--surface-container);
+    }
+    .seg-btn[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .seg-btn[aria-pressed="true"] .index-num {
+      color: var(--primary-container);
+    }
+    .jurisdiction-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .jurisdiction-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--section-rule);
+    }
+    .jurisdiction-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .jurisdiction-cell {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      margin-top: var(--space-lg);
+    }
+    .dossier-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9375rem;
+    }
+    .dossier-table th {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-surface);
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-bottom: var(--section-rule);
+    }
+    .dossier-table td {
+      padding: var(--space-md);
+      border-bottom: var(--hairline);
+      vertical-align: top;
+      line-height: 1.5;
+    }
+    .dossier-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Section 04: Pasal 42 & 44 Triad */
+    .triad-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-lg);
+    }
+    .triad-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 3px solid var(--secondary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      align-content: start;
+    }
+    .triad-card.accent-gold {
+      border-top-color: var(--data-2);
+    }
+    .triad-card.accent-pine {
+      border-top-color: var(--data-3);
+    }
+
+    /* Section 05: Sanction Chart & Simulator */
+    .sanction-shell {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .sanction-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--hairline);
+    }
+    .control-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .control-label {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .select-input {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-xl) var(--space-xs) var(--space-md);
+      border: 1px solid var(--border-secondary);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .toggle-group {
+      display: inline-flex;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+    .sanction-bars {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .sanction-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1.5fr) auto;
+      gap: var(--space-md);
+      align-items: center;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      cursor: pointer;
+      text-align: left;
+      width: 100%;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .sanction-row:hover {
+      background: var(--surface-container);
+    }
+    .sanction-row[aria-pressed="true"] {
+      background: var(--surface-highlight);
+      box-shadow: inset 4px 0 0 var(--primary-container), 0 0 0 1px var(--outline);
+    }
+    .bar-track {
+      height: 22px;
+      background: var(--surface-container);
+      border-radius: var(--badge-radius);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--data-1);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .bar-fill.is-corp {
+      background: var(--data-4);
+    }
+    .bar-amount {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      text-align: right;
+    }
+    .sanction-detail-card {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    /* Section 06: Interactive Compliance Checklist */
+    .checklist-grid {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .check-row {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: start;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-row:hover {
+      background: var(--surface-highlight);
+    }
+    .check-row.is-checked {
+      background: var(--positive-tint);
+      border-color: var(--positive);
+    }
+    .check-box {
+      width: 24px;
+      height: 24px;
+      margin-top: 2px;
+      accent-color: var(--secondary);
+      cursor: pointer;
+    }
+    .check-summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      padding: var(--space-md) var(--space-lg);
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      margin-bottom: var(--space-md);
+    }
+    .btn-secondary {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      background: var(--surface-container-low);
+      border: 1px solid var(--border-secondary);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container-high);
+    }
+
+    /* Footer / Sources */
+    .source-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+    }
+
+    /* Reveal animation */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Container Queries */
+    @container (max-width: 720px) {
+      .flow-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Mobile Breakpoint */
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-md) var(--space-2xl);
+        gap: var(--space-xl);
+      }
+      .editorial-split {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+      }
+      .sanction-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+      }
+      .bar-amount {
+        text-align: left;
+      }
+      .check-row {
+        grid-template-columns: auto minmax(0, 1fr);
+      }
+      .check-row .tag {
+        grid-column: 2;
+        justify-self: start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal-section {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="site-back" href="/#regulasi">← Kembali ke FaBa Indonesia</a>
+  <div class="page-grid">
+    <!-- HEADER DOSSIER -->
+    <header aria-label="Ringkasan Dossier">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Ikhtisar Hukum</span>
+          <span class="dossier-meta">UU No. 30 Tahun 2009 tentang Ketenagalistrikan • Konteks FABA</span>
+        </div>
+        <span class="dossier-meta">LN RI 2009 No. 133 • TLN No. 5052</span>
+      </div>
+
+      <h1 class="title">Posisi <em>Fly Ash</em> dan <em>Bottom Ash</em> (FABA) dalam Arsitektur UU No. 30 Tahun 2009 tentang Ketenagalistrikan</h1>
+
+      <p class="standfirst">
+        UU No. 30 Tahun 2009 tidak menyebut istilah FABA secara langsung. Namun, undang-undang ini memayungi aktivitas pembangkitan yang menghasilkan FABA dan mengikat pengelolanya melalui pasal jembatan lingkungan hidup (Pasal 42), syarat perizinan, Sertifikat Laik Operasi, pengawasan inspektur, hingga sanksi berjenjang.
+      </p>
+
+      <div class="card-grid" role="region" aria-label="Angka dan Ketentuan Kunci">
+        <article class="figure-card">
+          <span class="figure-label">Sebutan Eksplisit FABA</span>
+          <span class="figure-value">0 Pasal</span>
+          <span class="figure-note">Klasifikasi teknis abu terbang &amp; abu dasar didelegasikan ke hukum lingkungan hidup (Pasal 42).</span>
+        </article>
+        <article class="figure-card">
+          <span class="figure-label">Rezim Izin Pembangkit</span>
+          <span class="figure-value">2 Jalur</span>
+          <span class="figure-note">IUPTL (kepentingan umum, Ps. 19) dan Izin Operasi (kepentingan sendiri, Ps. 22–23).</span>
+        </article>
+        <article class="figure-card">
+          <span class="figure-label">Tingkat Kewenangan</span>
+          <span class="figure-value">3 Level</span>
+          <span class="figure-note">Pemerintah Pusat, Provinsi, dan Kabupaten/Kota membagi izin &amp; pengawasan (Pasal 5).</span>
+        </article>
+        <article class="figure-card">
+          <span class="figure-label">Denda Badan Usaha</span>
+          <span class="figure-value">+1/3 Maks.</span>
+          <span class="figure-note">Pemberatan denda pidana bagi korporasi di atas batas maksimal Rp500 juta–Rp5 miliar (Pasal 55).</span>
+        </article>
+      </div>
+
+      <nav class="briefing-nav" aria-label="Navigasi Bagian">
+        <a class="nav-jump" href="#bagian-01"><span class="index-num">01</span> Ruang Lingkup &amp; Asas</a>
+        <a class="nav-jump" href="#bagian-02"><span class="index-num">02</span> Peta Alur Kepatuhan</a>
+        <a class="nav-jump" href="#bagian-03"><span class="index-num">03</span> Pembagian Kewenangan</a>
+        <a class="nav-jump" href="#bagian-04"><span class="index-num">04</span> Pasal 42 &amp; Keteknikan</a>
+        <a class="nav-jump" href="#bagian-05"><span class="index-num">05</span> Pengawasan &amp; Sanksi</a>
+        <a class="nav-jump" href="#bagian-06"><span class="index-num">06</span> Daftar Periksa</a>
+      </nav>
+    </header>
+
+    <!-- BAGIAN 01 -->
+    <section id="bagian-01" class="reveal-section" aria-labelledby="h-bagian-01">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Bagian 01</span>
+          <span class="dossier-meta">Hubungan Pembangkitan Batubara &amp; Payung Ketenagalistrikan</span>
+        </div>
+        <span class="dossier-meta">Pasal 1, Pasal 2 &amp; Pasal 6</span>
+      </div>
+
+      <h2 id="h-bagian-01" class="section-heading">UU Ketenagalistrikan Mengatur Hulu Pembangkitan, Lalu Menyerahkan Pengaturan FABA ke Hukum Lingkungan</h2>
+      <p class="section-deck">Memahami batas yurisdiksi antara regulasi penyediaan listrik dan regulasi pengelolaan sisa pembakaran batubara.</p>
+
+      <div class="editorial-split">
+        <div>
+          <p class="prose">
+            Dalam praktik pembangkitan tenaga listrik berbahan bakar batubara—seperti Pembangkit Listrik Tenaga Uap (PLTU)—proses pembakaran menghasilkan residu padat berupa <em>fly ash</em> (abu terbang yang terbawa gas buang dan ditangkap alat pengendali emisi) serta <em>bottom ash</em> (abu dasar yang terkumpul di dasar tungku). Keduanya lazim disebut <strong>FABA</strong>.
+          </p>
+          <p class="prose">
+            Apabila ditelusuri di seluruh batang tubuh maupun penjelasan <strong>UU No. 30 Tahun 2009 tentang Ketenagalistrikan</strong>, tidak ada satu pun pasal yang menyebut istilah <em>fly ash</em>, <em>bottom ash</em>, FABA, maupun batubara secara spesifik. Hal ini wajar karena UU No. 30 Tahun 2009 dirancang sebagai payung tata kelola <strong>usaha ketenagalistrikan</strong> secara menyeluruh—mencakup pembangkitan, transmisi, distribusi, penjualan, hingga usaha penunjang (Pasal 1 angka 1–4 dan Pasal 8).
+          </p>
+          <p class="prose">
+            Kendati demikian, UU ini tidak melepaskan pelaku usaha pembangkitan dari tanggung jawab atas dampak operasional pembangkitnya, termasuk pengelolaan FABA. Sejak awal perumusannya pada <strong>Menimbang huruf d</strong> dan <strong>Pasal 2 ayat (1)</strong>, pembentuk undang-undang menegaskan bahwa tenaga listrik di samping bermanfaat juga dapat membahayakan, sehingga pemanfaatan sumber energi primer harus berpegang pada asas <strong>keamanan dan keselamatan</strong>, <strong>kelestarian fungsi lingkungan</strong>, serta pembangunan yang <strong>berkelanjutan</strong>.
+          </p>
+        </div>
+
+        <aside class="aside-box" aria-label="Asas Lingkungan dan Energi Primer">
+          <h3 class="aside-title">Jangkar Prinsip dalam UU 30/2009</h3>
+          <ul class="principle-list">
+            <li class="principle-item">
+              <span class="index-num">Ps. 1(4)</span>
+              <span><strong>Pembangkitan tenaga listrik</strong> ditetapkan sebagai kegiatan memproduksi tenaga listrik—titik lahirnya FABA pada PLTU.</span>
+            </li>
+            <li class="principle-item">
+              <span class="index-num">Ps. 2(1)c</span>
+              <span><strong>Asas berkelanjutan:</strong> usaha penyediaan dikelola agar berlangsung terus-menerus.</span>
+            </li>
+            <li class="principle-item">
+              <span class="index-num">Ps. 2(1)h</span>
+              <span><strong>Asas kelestarian fungsi lingkungan:</strong> memperhatikan lingkungan hidup dan lingkungan sekitar instalasi.</span>
+            </li>
+            <li class="principle-item">
+              <span class="index-num">Ps. 6(1)–(2)</span>
+              <span><strong>Energi primer:</strong> pemanfaatan optimal sesuai kebijakan energi nasional dengan mengutamakan energi baru &amp; terbarukan sesuai keekonomiannya.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- BAGIAN 02 -->
+    <section id="bagian-02" class="reveal-section" aria-labelledby="h-bagian-02">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Bagian 02</span>
+          <span class="dossier-meta">Alur Regulasi Interaktif</span>
+        </div>
+        <span class="dossier-meta">Klik setiap tahap untuk meninjau pasal &amp; implikasi FABA</span>
+      </div>
+
+      <h2 id="h-bagian-02" class="section-heading">Enam Titik Kendali Hukum bagi Pembangkit Penghasil FABA</h2>
+      <p class="section-deck">Dari pemilihan sumber energi primer hingga pengawasan lapangan, UU No. 30 Tahun 2009 menyematkan kewajiban lingkungan hidup pada setiap fase siklus izin pembangkit.</p>
+
+      <div class="flow-shell">
+        <div class="flow-grid">
+          <div class="flow-steps" role="group" aria-label="Tahapan Kepatuhan Hukum Pembangkit">
+            <button type="button" class="flow-step-btn" data-step="0" aria-pressed="true" onclick="selectFlowStep(0)">
+              <span class="index-num">01</span>
+              <span>
+                <span class="flow-step-title">Rencana Umum &amp; Sumber Energi Primer</span>
+                <span class="flow-step-pasal">Pasal 6 &amp; Pasal 7</span>
+              </span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="flow-connector" aria-hidden="true"><span class="flow-connector-line"></span></div>
+
+            <button type="button" class="flow-step-btn" data-step="1" aria-pressed="false" onclick="selectFlowStep(1)">
+              <span class="index-num">02</span>
+              <span>
+                <span class="flow-step-title">Klasifikasi Usaha Pembangkitan (Umum vs. Sendiri)</span>
+                <span class="flow-step-pasal">Pasal 9, Pasal 10 &amp; Pasal 12</span>
+              </span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="flow-connector" aria-hidden="true"><span class="flow-connector-line"></span></div>
+
+            <button type="button" class="flow-step-btn" data-step="2" aria-pressed="false" onclick="selectFlowStep(2)">
+              <span class="index-num">03</span>
+              <span>
+                <span class="flow-step-title">Gerbang Perizinan &amp; Syarat Lingkungan</span>
+                <span class="flow-step-pasal">Pasal 19, Pasal 22 &amp; Pasal 23 ayat (2)</span>
+              </span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="flow-connector" aria-hidden="true"><span class="flow-connector-line"></span></div>
+
+            <button type="button" class="flow-step-btn" data-step="3" aria-pressed="false" onclick="selectFlowStep(3)">
+              <span class="index-num">04</span>
+              <span>
+                <span class="flow-step-title">Pasal Jembatan Lingkungan Hidup &amp; SLO</span>
+                <span class="flow-step-pasal">Pasal 42 &amp; Pasal 44 ayat (1)–(6)</span>
+              </span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="flow-connector" aria-hidden="true"><span class="flow-connector-line"></span></div>
+
+            <button type="button" class="flow-step-btn" data-step="4" aria-pressed="false" onclick="selectFlowStep(4)">
+              <span class="index-num">05</span>
+              <span>
+                <span class="flow-step-title">Pembinaan, Inspeksi &amp; Pengawasan</span>
+                <span class="flow-step-pasal">Pasal 46 &amp; Pasal 47</span>
+              </span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="flow-connector" aria-hidden="true"><span class="flow-connector-line"></span></div>
+
+            <button type="button" class="flow-step-btn" data-step="5" aria-pressed="false" onclick="selectFlowStep(5)">
+              <span class="index-num">06</span>
+              <span>
+                <span class="flow-step-title">Sanksi Administratif &amp; Ancaman Pidana</span>
+                <span class="flow-step-pasal">Pasal 48 &amp; Pasal 49–55</span>
+              </span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+
+          <div id="flow-detail" class="flow-detail-panel" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN 03 -->
+    <section id="bagian-03" class="reveal-section" aria-labelledby="h-bagian-03">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Bagian 03</span>
+          <span class="dossier-meta">Desentralisasi Kewenangan &amp; Pelaku Usaha</span>
+        </div>
+        <span class="dossier-meta">Pasal 4, Pasal 5, Pasal 10–13 &amp; Pasal 56</span>
+      </div>
+
+      <h2 id="h-bagian-03" class="section-heading">Siapa Memberi Izin dan Mengawasi Pembangkit Penghasil FABA?</h2>
+      <p class="section-deck">Kewenangan penerbitan izin, pengawasan lingkungan hidup, hingga penjatuhan sanksi bergantung pada status badan usaha serta jangkauan wilayah instalasinya.</p>
+
+      <div class="control-strip" role="group" aria-label="Pilih Skala Kewenangan Pembangkit">
+        <button type="button" class="seg-btn" data-jur="pusat" aria-pressed="true" onclick="selectJurisdiction('pusat')">
+          <span class="index-num">A</span> Pemerintah Pusat (BUMN / Lintas Provinsi)
+        </button>
+        <button type="button" class="seg-btn" data-jur="provinsi" aria-pressed="false" onclick="selectJurisdiction('provinsi')">
+          <span class="index-num">B</span> Pemerintah Provinsi (Lintas Kab/Kota)
+        </button>
+        <button type="button" class="seg-btn" data-jur="kabkota" aria-pressed="false" onclick="selectJurisdiction('kabkota')">
+          <span class="index-num">C</span> Pemerintah Kab/Kota (Dalam 1 Kab/Kota)
+        </button>
+      </div>
+
+      <div id="jurisdiction-panel" class="jurisdiction-panel" aria-live="polite">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="table-wrap">
+        <table class="dossier-table">
+          <thead>
+            <tr>
+              <th>Kategori Pembangkit</th>
+              <th>Izin di UU 30/2009</th>
+              <th>Pelaku Usaha (Pasal 11 &amp; 13)</th>
+              <th>Implikasi bagi Pengelolaan FABA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Kepentingan Umum</strong><br><span class="dossier-meta">Pasal 9 huruf a &amp; Pasal 10</span></td>
+              <td><strong>IUPTL</strong><br>(Pasal 19 ayat (2))</td>
+              <td>BUMN (prioritas pertama), BUMD, Badan Usaha Swasta (IPP), Koperasi, Swadaya Masyarakat. PT PLN (Persero) dianggap telah memiliki IUPTL (Pasal 56 angka 1).</td>
+              <td>Wajib memenuhi ketentuan keselamatan ketenagalistrikan &amp; ramah lingkungan (Ps. 28 huruf c), mengutamakan potensi dalam negeri (Ps. 28 huruf d), serta patuh pada aturan lingkungan hidup (Ps. 42).</td>
+            </tr>
+            <tr>
+              <td><strong>Kepentingan Sendiri</strong><br><span class="dossier-meta">Pasal 9 huruf b &amp; Pasal 12</span></td>
+              <td><strong>Izin Operasi</strong><br>(Pasal 22 &amp; 23)</td>
+              <td>Instansi pemerintah, pemda, BUMN, BUMD, badan usaha swasta (mis. kawasan industri/pabrik dengan PLTU <em>captive</em>), koperasi, perseorangan, dan lembaga lainnya.</td>
+              <td>Izin Operasi ditetapkan hanya setelah memenuhi <strong>persyaratan administratif, teknis, dan lingkungan</strong> (Pasal 23 ayat (2)). Kelebihan listrik dapat dijual hanya atas persetujuan Pemerintah/Pemda (Pasal 23 ayat (3)).</td>
+            </tr>
+            <tr>
+              <td><strong>Usaha Jasa Penunjang</strong><br><span class="dossier-meta">Pasal 15–16 &amp; Pasal 25</span></td>
+              <td><strong>IUJPTL</strong><br>(Pasal 25 ayat (1))</td>
+              <td>BUMN, BUMD, badan usaha swasta, dan koperasi yang memiliki sertifikasi, klasifikasi, dan kualifikasi.</td>
+              <td>Mencakup pembangunan/pemasangan, pengoperasian, pemeliharaan instalasi, serta pemeriksaan/pengujian—termasuk sistem penanganan abu dan instalasi pengendali dampak lingkungan pembangkit (Pasal 16 ayat (1)).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- BAGIAN 04 -->
+    <section id="bagian-04" class="reveal-section" aria-labelledby="h-bagian-04">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Bagian 04</span>
+          <span class="dossier-meta">Mekanisme Hukum Lingkungan &amp; Keteknikan</span>
+        </div>
+        <span class="dossier-meta">Bab IX &amp; Bab XI (Pasal 30, 42, 43, 44)</span>
+      </div>
+
+      <h2 id="h-bagian-04" class="section-heading">Pasal 42 sebagai Jembatan Hukum, Didukung Syarat SLO dan Ramah Lingkungan</h2>
+      <p class="section-deck">Bab XI UU No. 30 Tahun 2009 menempatkan kepatuhan lingkungan hidup sebagai kewajiban hukum yang berdiri sejajar dengan keselamatan ketenagalistrikan.</p>
+
+      <div class="triad-grid">
+        <article class="triad-card">
+          <span class="tag tag-petrol">Pasal 42 — Pasal Jembatan</span>
+          <h3 class="subhead">Tunduk Penuh pada Hukum Lingkungan Hidup</h3>
+          <p class="prose">
+            <em>"Setiap kegiatan usaha ketenagalistrikan wajib memenuhi ketentuan yang disyaratkan dalam peraturan perundang-undangan di bidang lingkungan hidup."</em>
+          </p>
+          <p class="prose">
+            Melalui klausul ini, perdebatan mengenai status FABA (apakah dikategorikan limbah B3 atau non-B3), kewajiban penyimpanan sementara, pengelolaan <em>ash yard</em>/penimbunan, pemantauan kualitas air lindi maupun debu, hingga pemanfaatan FABA sebagai bahan baku konstruksi sepenuhnya mengikuti rezim peraturan lingkungan hidup—namun pelanggarannya dapat langsung dijatuhi sanksi administratif UU Ketenagalistrikan (Pasal 48).
+          </p>
+        </article>
+
+        <article class="triad-card accent-gold">
+          <span class="tag">Pasal 44 — Keselamatan &amp; SLO</span>
+          <h3 class="subhead">Instalasi Wajib Andal, Aman, dan Ramah Lingkungan</h3>
+          <p class="prose">
+            Pasal 44 ayat (2) menetapkan tiga tujuan keselamatan ketenagalistrikan: instalasi andal dan aman, aman dari bahaya bagi manusia serta makhluk hidup lainnya, dan <strong>ramah lingkungan</strong>.
+          </p>
+          <p class="prose">
+            Untuk memastikannya di lapangan, setiap instalasi tenaga listrik yang beroperasi wajib memiliki <strong>Sertifikat Laik Operasi (SLO)</strong> (ayat 4), peralatan wajib memenuhi <strong>SNI</strong> (ayat 5), dan setiap tenaga teknik wajib memiliki <strong>sertifikat kompetensi</strong> (ayat 6).
+          </p>
+        </article>
+
+        <article class="triad-card accent-pine">
+          <span class="tag tag-positive">Pasal 30–32 — Penggunaan Tanah</span>
+          <h3 class="subhead">Kewajiban Ganti Rugi Lahan Fasilitas Pembangkit</h3>
+          <p class="prose">
+            Penjelasan Pasal 30 ayat (2) menyebut penggunaan tanah secara langsung oleh pemegang IUPTL mencakup pembangunan instalasi pembangkitan, gardu induk, dan tapak menara transmisi.
+          </p>
+          <p class="prose">
+            Apabila fasilitas pembangkit—termasuk area penampungan abu atau sarana pendukungnya—menggunakan tanah milik pemegang hak, pemegang izin wajib menyelesaikan pembebasan dan memberikan <strong>ganti rugi hak atas tanah</strong> (beserta bangunan dan tanaman di atasnya) sebelum kegiatan dimulai (Pasal 30 ayat (5)).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- BAGIAN 05 -->
+    <section id="bagian-05" class="reveal-section" aria-labelledby="h-bagian-05">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Bagian 05</span>
+          <span class="dossier-meta">Pembinaan, Pengawasan &amp; Eksposur Sanksi</span>
+        </div>
+        <span class="dossier-meta">Bab XII, XIII, XIV &amp; XV (Pasal 46–55)</span>
+      </div>
+
+      <h2 id="h-bagian-05" class="section-heading">Pengawasan Inspektur hingga Sanksi Berjenjang bagi Pelanggar Lingkungan &amp; Izin</h2>
+      <p class="section-deck">Pelanggaran atas Pasal 42 memicu sanksi administratif bertingkat hingga pencabutan izin, sementara kelalaian keselamatan, operasi tanpa SLO, atau ketidakpatuhan izin berujung pidana.</p>
+
+      <div class="aside-box" style="margin-bottom: var(--space-lg);">
+        <h3 class="aside-title">Mandat Pengawasan Lapangan (Pasal 46 &amp; Pasal 47)</h3>
+        <p class="prose" style="max-width: none;">
+          Pemerintah atau pemerintah daerah melakukan pembinaan dan pengawasan terhadap 10 aspek usaha penyediaan tenaga listrik (Pasal 46 ayat (1)), termasuk <strong>penyediaan dan pemanfaatan sumber energi pembangkit (huruf a)</strong>, <strong>persyaratan keteknikan (huruf c)</strong>, serta <strong>pemenuhan aspek perlindungan lingkungan hidup (huruf d)</strong>. Pengawas berwenang melakukan inspeksi lapangan, meminta dan mengevaluasi laporan usaha, serta menjatuhkan sanksi administratif dengan bantuan <strong>Inspektur Ketenagalistrikan</strong> dan <strong>Penyidik Pegawai Negeri Sipil (PPNS)</strong> yang berwenang menyegel peralatan dan menyita alat bukti tindak pidana (Pasal 47 ayat (2)).
+        </p>
+      </div>
+
+      <div class="sanction-shell">
+        <div class="sanction-controls">
+          <div class="control-group">
+            <span class="control-label">Subjek Pelaku Hukum (Efek Pasal 55 ayat 2)</span>
+            <div class="toggle-group" role="group" aria-label="Pilih Subjek Pelaku">
+              <button type="button" class="seg-btn" id="btn-subj-orang" aria-pressed="false" onclick="setSanctionSubject('orang')">
+                Orang Perseorangan
+              </button>
+              <button type="button" class="seg-btn" id="btn-subj-badan" aria-pressed="true" onclick="setSanctionSubject('badan')">
+                Badan Usaha (Denda Maks. +1/3)
+              </button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="sanction-filter">Saring Kategori Pelanggaran</label>
+            <select id="sanction-filter" class="select-input" onchange="filterSanctions(this.value)">
+              <option value="all">Semua Ketentuan Pidana (Pasal 49–54)</option>
+              <option value="keselamatan">Keselamatan, SLO &amp; SNI (Pasal 50, 51, 54)</option>
+              <option value="izin">Perizinan Pembangkit &amp; Jasa (Pasal 49, 53)</option>
+              <option value="tanah">Kewajiban Tanah &amp; Tanaman (Pasal 52)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="sanction-bars" class="sanction-bars" role="group" aria-label="Grafik Perbandingan Ancaman Denda Pidana">
+          <!-- Populated by JS -->
+        </div>
+
+        <div id="sanction-detail" class="sanction-detail-card" aria-live="polite">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <div class="figure-card" style="margin-top: var(--space-lg);">
+        <span class="figure-label">Sanksi Administratif Khusus Pelanggaran Pasal 42 (Lingkungan Hidup)</span>
+        <p class="prose" style="max-width: none; margin-top: var(--space-xs);">
+          Berdasarkan <strong>Pasal 48 ayat (1)</strong>, setiap orang yang melanggar ketentuan <strong>Pasal 42</strong> (kewajiban memenuhi peraturan perundang-undangan lingkungan hidup), maupun Pasal 28 (kewajiban pemegang IUPTL), dikenai sanksi administratif oleh Menteri, gubernur, atau bupati/walikota berupa: <strong>(a) teguran tertulis</strong>, <strong>(b) pembekuan kegiatan sementara</strong>, dan/atau <strong>(c) pencabutan izin usaha</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- BAGIAN 06 -->
+    <section id="bagian-06" class="reveal-section" aria-labelledby="h-bagian-06">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Bagian 06</span>
+          <span class="dossier-meta">Daftar Periksa Kepatuhan Berbasis UU 30/2009</span>
+        </div>
+        <span class="dossier-meta">Self-Check Pengelola Pembangkit</span>
+      </div>
+
+      <h2 id="h-bagian-06" class="section-heading">Enam Titik Verifikasi Kepatuhan bagi Pembangkit Penghasil FABA</h2>
+      <p class="section-deck">Gunakan daftar periksa interaktif di bawah ini untuk memetakan kewajiban hukum ketenagalistrikan yang bersinggungan langsung dengan operasional pembangkit dan pengelolaan residu pembakarannya.</p>
+
+      <div class="check-summary-bar">
+        <div>
+          <span class="figure-label" style="display: block;">Progres Verifikasi Sesi</span>
+          <strong id="check-progress-text" style="font-family: var(--font-headline); font-size: 1.25rem; font-variant-numeric: tabular-nums;">0 dari 6 butir terpenuhi</strong>
+        </div>
+        <button type="button" class="btn-secondary" id="btn-reset-checks" onclick="resetChecklist(this)">Atur Ulang Daftar</button>
+      </div>
+
+      <div id="checklist-container" class="checklist-grid">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- FOOTER SUMBER -->
+    <footer class="source-footer" aria-label="Sumber dan Catatan Metodologi">
+      <p style="margin: 0;">
+        <strong>Sumber Hukum Utama:</strong> Undang-Undang Republik Indonesia Nomor 30 Tahun 2009 tentang Ketenagalistrikan (disahkan dan diundangkan pada 23 September 2009; Lembaran Negara RI Tahun 2009 Nomor 133, Tambahan Lembaran Negara RI Nomor 5052), beserta Penjelasannya.
+      </p>
+      <p style="margin: 0;">
+        <strong>Catatan Batasan Materi:</strong> Dossier ini memetakan ketentuan yang secara eksplisit tercantum di dalam naskah UU No. 30 Tahun 2009 dan menghubungkannya secara fungsional dengan konteks pengelolaan <em>fly ash</em> dan <em>bottom ash</em> (FABA) di unit pembangkitan listrik. Ketentuan teknis mengenai klasifikasi status limbah B3/non-B3, standar penyimpanan, pengangkutan, dan pemanfaatan FABA diatur terpisah dalam peraturan perundang-undangan di bidang lingkungan hidup sesuai rujukan eksplisit <strong>Pasal 42</strong>.
+      </p>
+      <p style="margin: 0;">
+        <strong>Catatan Perubahan:</strong> UU No. 30 Tahun 2009 telah diubah melalui klaster ketenagalistrikan UU Cipta Kerja (UU No. 11 Tahun 2020, kemudian UU No. 6 Tahun 2023). Sejumlah ketentuan yang dipetakan di sini, antara lain pembagian kewenangan (Pasal 5) dan perizinan, dirumuskan dari naskah asli tahun 2009. Untuk keperluan perizinan atau penegakan hukum, gunakan naskah terkini beserta peraturan pelaksananya.
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    const FLOW_STEPS = [
+      {
+        num: `01`,
+        title: `Rencana Umum & Pemanfaatan Sumber Energi Primer`,
+        pasal: `Pasal 6 & Pasal 7`,
+        quote: `“Sumber energi primer yang terdapat di dalam negeri dan/atau berasal dari luar negeri harus dimanfaatkan secara optimal sesuai dengan kebijakan energi nasional untuk menjamin penyediaan tenaga listrik yang berkelanjutan.” (Pasal 6 ayat 1)`,
+        kaitanFaba: `Pemilihan bahan bakar primer (seperti batubara untuk PLTU) menentukan volume dan karakteristik FABA yang dihasilkan. Pasal 6 ayat (2) mengamanatkan pengutamaan energi baru dan terbarukan dengan memperhatikan keekonomiannya, sedangkan penyediaan energi pembangkit masuk dalam RUKN/RUKD (Pasal 7).`,
+        subjek: `Pemerintah, Pemerintah Daerah & Penyusun RUKN/RUKD`
+      },
+      {
+        num: `02`,
+        title: `Klasifikasi Usaha Pembangkitan (Kepentingan Umum vs. Sendiri)`,
+        pasal: `Pasal 9, Pasal 10, Pasal 12 & Pasal 16`,
+        quote: `“Usaha penyediaan tenaga listrik terdiri atas: a. usaha penyediaan tenaga listrik untuk kepentingan umum; dan b. usaha penyediaan tenaga listrik untuk kepentingan sendiri.” (Pasal 9)`,
+        kaitanFaba: `Penghasil FABA tidak terbatas pada PLTU utilitas umum (BUMN/PLN atau IPP swasta), melainkan juga pembangkit kepentingan sendiri (captive power) di kawasan industri (Pasal 12–13). Jasa pemeliharaan/pengujian instalasi pembangkitan juga tercakup sebagai Usaha Jasa Penunjang (Pasal 16).`,
+        subjek: `BUMN (prioritas 1), BUMD, Swasta, Koperasi, Swadaya & Pemilik Pembangkit Captive`
+      },
+      {
+        num: `03`,
+        title: `Gerbang Perizinan & Syarat Lingkungan`,
+        pasal: `Pasal 19, Pasal 22 & Pasal 23 ayat (2)`,
+        quote: `“Izin operasi sebagaimana dimaksud pada ayat (1) ditetapkan setelah memenuhi persyaratan administratif, teknis, dan lingkungan.” (Pasal 23 ayat 2)`,
+        kaitanFaba: `Pembangkit untuk kepentingan umum wajib memegang IUPTL (Pasal 19 ayat 2), sedangkan pembangkit untuk kepentingan sendiri dengan kapasitas tertentu wajib memiliki Izin Operasi (Pasal 22). Persyaratan lingkungan menjadi prasyarat sejak tahap penerbitan izin—bukan sekadar formalitas pasca-operasi.`,
+        subjek: `Pemohon IUPTL, Pemohon Izin Operasi & Pemberi Izin (Pusat/Daerah)`
+      },
+      {
+        num: `04`,
+        title: `Pasal Jembatan Lingkungan Hidup, SLO & Ramah Lingkungan`,
+        pasal: `Pasal 42 & Pasal 44 ayat (1)–(6)`,
+        quote: `“Setiap kegiatan usaha ketenagalistrikan wajib memenuhi ketentuan yang disyaratkan dalam peraturan perundang-undangan di bidang lingkungan hidup.” (Pasal 42)`,
+        kaitanFaba: `Ini adalah simpul hukum terpenting bagi FABA. Ketentuan baku mutu, penyimpanan, pengelolaan, dan pemanfaatan FABA berada pada hukum lingkungan hidup, tetapi dipaksakan kepatuhannya lewat Pasal 42. Selain itu, Pasal 44 mewajibkan kondisi “ramah lingkungan”, Sertifikat Laik Operasi (SLO) bagi instalasi, SNI peralatan, serta sertifikat kompetensi tenaga teknik.`,
+        subjek: `Setiap Pelaku Usaha Ketenagalistrikan & Tenaga Teknik`
+      },
+      {
+        num: `05`,
+        title: `Pembinaan, Inspeksi Lapangan & Pengawasan PPNS`,
+        pasal: `Pasal 46 & Pasal 47`,
+        quote: `“Pemerintah atau pemerintah daerah sesuai dengan kewenangannya melakukan pembinaan dan pengawasan terhadap usaha penyediaan tenaga listrik dalam hal: ... d. pemenuhan aspek perlindungan lingkungan hidup.” (Pasal 46 ayat 1 huruf d)`,
+        kaitanFaba: `Pemerintah/Pemda berhak melakukan inspeksi langsung ke lokasi pembangkit, meminta laporan pelaksanaan usaha, dan mengevaluasinya. Pengawasan keteknikan dibantu oleh Inspektur Ketenagalistrikan dan PPNS yang berwenang memeriksa sarana, menghentikan alat, serta menyegel barang bukti (Pasal 46 ayat 3 & Pasal 47).`,
+        subjek: `Menteri/Gubernur/Bupati-Walikota, Inspektur Ketenagalistrikan & PPNS`
+      },
+      {
+        num: `06`,
+        title: `Sanksi Administratif & Ancaman Pidana Berlapis`,
+        pasal: `Pasal 48 & Pasal 49–55`,
+        quote: `“Setiap orang yang melanggar ketentuan sebagaimana dimaksud dalam ... Pasal 42 ... dikenai sanksi administratif berupa: a. teguran tertulis; b. pembekuan kegiatan sementara; dan/atau c. pencabutan izin usaha.” (Pasal 48 ayat 1)`,
+        kaitanFaba: `Pelanggaran Pasal 42 (kewajiban lingkungan hidup) atau Pasal 28 (kewajiban IUPTL) langsung memicu sanksi administratif hingga pencabutan izin. Jika kelalaian keselamatan berujung terganggunya pasokan atau korban jiwa, atau instalasi beroperasi tanpa SLO, berlaku pidana penjara dan denda berat (ditambah +1/3 untuk badan usaha sesuai Pasal 55).`,
+        subjek: `Badan Usaha, Pengurus Korporasi & Perseorangan`
+      }
+    ];
+
+    const JURISDICTIONS = {
+      pusat: {
+        badge: `Kewenangan Pemerintah Pusat • Pasal 5 ayat (1)`,
+        title: `BUMN (termasuk PT PLN), Penanaman Modal Asing, atau Instalasi Lintas Provinsi`,
+        authority: `Presiden / Menteri yang membidangi ketenagalistrikan`,
+        items: [
+          {
+            label: `Penerbitan Izin Pembangkit`,
+            value: `IUPTL bagi badan usaha yang wilayah usahanya lintas provinsi, dilakukan oleh BUMN, atau menjual listrik kepada pemegang IUPTL pusat (Ps. 5 ayat 1 huruf h); serta Izin Operasi lintas provinsi (huruf i).`
+          },
+          {
+            label: `Pengawasan Lingkungan & Teknis`,
+            value: `Pembinaan dan pengawasan pemenuhan aspek perlindungan lingkungan hidup (Ps. 46) bagi badan usaha berizin Pemerintah Pusat, serta pengangkatan & pembinaan jabatan fungsional Inspektur Ketenagalistrikan (huruf o–q).`
+          },
+          {
+            label: `Usaha Jasa Penunjang`,
+            value: `Izin Usaha Jasa Penunjang Tenaga Listrik (termasuk kontraktor pengoperasian/pemeliharaan instalasi) yang dilakukan BUMN atau penanam modal asing / mayoritas saham asing (Ps. 5 ayat 1 huruf l).`
+          },
+          {
+            label: `Penjatuh Sanksi Administratif`,
+            value: `Menteri menetapkan sanksi administratif (teguran tertulis, pembekuan sementara, pencabutan izin) atas pelanggaran Pasal 42 atau Pasal 28 pada izin pusat (Ps. 5 ayat 1 huruf r & Ps. 48 ayat 2).`
+          }
+        ]
+      },
+      provinsi: {
+        badge: `Kewenangan Pemerintah Provinsi • Pasal 5 ayat (2)`,
+        title: `Pembangkit Swasta / BUMD / Koperasi dengan Cakupan Lintas Kabupaten/Kota`,
+        authority: `Gubernur beserta perangkat daerah provinsi`,
+        items: [
+          {
+            label: `Penerbitan Izin Pembangkit`,
+            value: `IUPTL untuk badan usaha yang wilayah usahanya lintas kabupaten/kota dalam satu provinsi (Ps. 5 ayat 2 huruf c) dan Izin Operasi dengan fasilitas instalasi lintas kabupaten/kota (huruf d).`
+          },
+          {
+            label: `Pengawasan Lingkungan & Teknis`,
+            value: `Pembinaan dan pengawasan terhadap badan usaha yang izinnya ditetapkan pemerintah provinsi (huruf i) serta pengangkatan Inspektur Ketenagalistrikan tingkat provinsi (huruf j).`
+          },
+          {
+            label: `Perencanaan Energi Daerah`,
+            value: `Penetapan Peraturan Daerah Provinsi (huruf a) dan Rencana Umum Ketenagalistrikan Daerah (RUKD) Provinsi setelah berkonsultasi dengan DPRD (huruf b & Ps. 7 ayat 3).`
+          },
+          {
+            label: `Penjatuh Sanksi Administratif`,
+            value: `Gubernur berwenang menjatuhkan sanksi administratif hingga pencabutan izin bagi pembangkit di bawah izin provinsi yang melanggar kewajiban lingkungan hidup Pasal 42 (Ps. 5 ayat 2 huruf k & Ps. 48 ayat 2).`
+          }
+        ]
+      },
+      kabkota: {
+        badge: `Kewenangan Pemerintah Kabupaten/Kota • Pasal 5 ayat (3)`,
+        title: `Pembangkit Lokal / Captive dengan Fasilitas di Dalam Satu Kabupaten/Kota`,
+        authority: `Bupati atau Walikota beserta perangkat daerah`,
+        items: [
+          {
+            label: `Penerbitan Izin Pembangkit`,
+            value: `IUPTL untuk wilayah usaha dalam satu kabupaten/kota (Ps. 5 ayat 3 huruf c) dan Izin Operasi yang seluruh fasilitas instalasinya berada dalam kabupaten/kota tersebut (huruf d).`
+          },
+          {
+            label: `Pengawasan Lingkungan & Teknis`,
+            value: `Pembinaan dan pengawasan kepada badan usaha berizin kabupaten/kota (huruf j) dan pengangkatan Inspektur Ketenagalistrikan kabupaten/kota (huruf k).`
+          },
+          {
+            label: `Usaha Jasa Penunjang PMDN`,
+            value: `Penetapan izin usaha jasa penunjang tenaga listrik bagi badan usaha yang mayoritas sahamnya dimiliki oleh penanam modal dalam negeri (Ps. 5 ayat 3 huruf g).`
+          },
+          {
+            label: `Penjatuh Sanksi Administratif`,
+            value: `Bupati atau walikota menetapkan sanksi administratif atas pelanggaran Pasal 42 atau kewajiban izin pada pembangkit lokal berizin kabupaten/kota (Ps. 5 ayat 3 huruf l & Ps. 48 ayat 2).`
+          }
+        ]
+      }
+    };
+
+    const SANCTIONS = [
+      {
+        id: `ps54-2`,
+        pasal: `Pasal 54 ayat (2)`,
+        category: `keselamatan`,
+        title: `Peralatan / Pemanfaat Listrik Tidak Sesuai SNI`,
+        prison: `Maks. 5 tahun`,
+        baseFineMiliar: 5.0,
+        summary: `Memproduksi, mengedarkan, atau memperjualbelikan peralatan dan pemanfaat tenaga listrik yang tidak sesuai Standar Nasional Indonesia (Pasal 44 ayat 5).`
+      },
+      {
+        id: `ps49-2`,
+        pasal: `Pasal 49 ayat (2)`,
+        category: `izin`,
+        title: `Penyediaan Listrik Tanpa Izin Operasi (Kepentingan Sendiri)`,
+        prison: `Maks. 5 tahun`,
+        baseFineMiliar: 4.0,
+        summary: `Menyelenggarakan penyediaan tenaga listrik untuk kepentingan sendiri pada kapasitas wajib izin tanpa memiliki Izin Operasi (Pasal 22).`
+      },
+      {
+        id: `ps52-1`,
+        pasal: `Pasal 52 ayat (1)–(2)`,
+        category: `tanah`,
+        title: `Mengabaikan Ganti Rugi / Kompensasi Tanah`,
+        prison: `Maks. 5 tahun (+ pencabutan izin)`,
+        baseFineMiliar: 3.0,
+        summary: `Melakukan usaha penyediaan tenaga listrik tanpa memenuhi kewajiban ganti rugi hak atas tanah atau kompensasi kepada pemegang hak tanah, bangunan, dan tanaman (Pasal 30 ayat 1).`
+      },
+      {
+        id: `ps51-2`,
+        pasal: `Pasal 51 ayat (2)`,
+        category: `keselamatan`,
+        title: `Langgar Keselamatan hingga Listrik Putus & Rugikan Masyarakat`,
+        prison: `Maks. 5 tahun`,
+        baseFineMiliar: 2.5,
+        summary: `Tidak memenuhi ketentuan keselamatan ketenagalistrikan (Pasal 44 ayat 1—mencakup aspek andal, aman, dan ramah lingkungan) sehingga memutus aliran listrik dan merugikan masyarakat.`
+      },
+      {
+        id: `ps49-1`,
+        pasal: `Pasal 49 ayat (1)`,
+        category: `izin`,
+        title: `Penyediaan Kepentingan Umum Tanpa IUPTL`,
+        prison: `Maks. 3 tahun`,
+        baseFineMiliar: 2.0,
+        summary: `Melakukan usaha penyediaan tenaga listrik untuk kepentingan umum tanpa Izin Usaha Penyediaan Tenaga Listrik (Pasal 19 ayat 2).`
+      },
+      {
+        id: `ps53`,
+        pasal: `Pasal 53`,
+        category: `izin`,
+        title: `Usaha Jasa Penunjang Tenaga Listrik Tanpa Izin`,
+        prison: `Maks. 5 tahun`,
+        baseFineMiliar: 2.0,
+        summary: `Melakukan kegiatan usaha jasa penunjang (termasuk pengoperasian, pemeliharaan, atau pengujian instalasi) tanpa IUJPTL (Pasal 25 ayat 1).`
+      },
+      {
+        id: `ps50-2`,
+        pasal: `Pasal 50 ayat (2)–(3)`,
+        category: `keselamatan`,
+        title: `Pemegang Izin Langgar Keselamatan hingga Korban Meninggal`,
+        prison: `Maks. 10 tahun (+ wajib ganti rugi)`,
+        baseFineMiliar: 1.0,
+        summary: `Pemegang IUPTL atau Izin Operasi yang tidak memenuhi keselamatan ketenagalistrikan (Pasal 44 ayat 1) hingga mengakibatkan matinya seseorang, disertai kewajiban ganti rugi kepada korban.`
+      },
+      {
+        id: `ps54-1`,
+        pasal: `Pasal 54 ayat (1)`,
+        category: `keselamatan`,
+        title: `Mengoperasikan Instalasi Tanpa Sertifikat Laik Operasi (SLO)`,
+        prison: `Maks. 5 tahun`,
+        baseFineMiliar: 0.5,
+        summary: `Mengoperasikan instalasi tenaga listrik—termasuk unit pembangkit—tanpa memiliki Sertifikat Laik Operasi yang sah (Pasal 44 ayat 4).`
+      }
+    ];
+
+    const CHECKLIST_ITEMS = [
+      {
+        id: `chk-1`,
+        pasal: `Pasal 19 / 22–23`,
+        title: `Izin Usaha (IUPTL atau Izin Operasi) Aktif dan Memuat Persyaratan Lingkungan`,
+        desc: `Pastikan unit pembangkit memiliki IUPTL (kepentingan umum) atau Izin Operasi (kepentingan sendiri) dari instansi berwenang sesuai Pasal 5, dengan syarat administratif, teknis, dan lingkungan terpenuhi.`
+      },
+      {
+        id: `chk-2`,
+        pasal: `Pasal 42`,
+        title: `Kepatuhan terhadap Peraturan Perundang-undangan Lingkungan Hidup`,
+        desc: `Pastikan penyimpanan, penimbunan, pengelolaan, dan/atau pemanfaatan FABA mengikuti standar pengelolaan lingkungan hidup yang berlaku agar terhindar dari sanksi administratif Pasal 48.`
+      },
+      {
+        id: `chk-3`,
+        pasal: `Pasal 44 ayat (2) & (4)`,
+        title: `Sertifikat Laik Operasi (SLO) Instalasi Pembangkit Berlaku`,
+        desc: `Instalasi pembangkitan wajib mengantongi SLO dan memenuhi kondisi andal, aman bagi manusia dan makhluk hidup lainnya, serta ramah lingkungan. Operasi tanpa SLO berisiko pidana (Pasal 54 ayat 1).`
+      },
+      {
+        id: `chk-4`,
+        pasal: `Pasal 44 ayat (6) & Ps. 16`,
+        title: `Kompetensi Tenaga Teknik & Izin Kontraktor Jasa Penunjang`,
+        desc: `Pastikan personel teknis pembangkit memiliki sertifikat kompetensi, dan apabila pengoperasian/pemeliharaan instalasi memakai pihak ketiga, mitra tersebut mengantongi IUJPTL (Pasal 25).`
+      },
+      {
+        id: `chk-5`,
+        pasal: `Pasal 46 ayat (1)–(3)`,
+        title: `Kesiapan Pelaporan Berkala & Inspeksi Pengawasan`,
+        desc: `Dokumentasikan laporan pemanfaatan sumber energi, keteknikan, dan pemenuhan aspek perlindungan lingkungan hidup untuk evaluasi Pemerintah/Pemda dan inspeksi oleh Inspektur Ketenagalistrikan.`
+      },
+      {
+        id: `chk-6`,
+        pasal: `Pasal 30–32`,
+        title: `Penyelesaian Ganti Rugi Lahan Fasilitas Pembangkit & Penunjang`,
+        desc: `Sebelum membangun atau memperluas tapak instalasi pembangkitan beserta fasilitas pendukungnya di atas tanah berhak, selesaikan kewajiban ganti rugi tanah, bangunan, dan tanaman.`
+      }
+    ];
+
+    let activeFlowStep = 0;
+    let activeJurisdiction = `pusat`;
+    let sanctionSubject = `badan`;
+    let sanctionFilter = `all`;
+    let activeSanctionId = `ps54-2`;
+    const checkedIds = new Set();
+
+    function formatRupiahMiliar(miliarValue) {
+      if (miliarValue < 1) {
+        const juta = Math.round(miliarValue * 1000);
+        return `Rp${juta.toLocaleString(`id-ID`)} Juta`;
+      }
+      const rounded = Math.round(miliarValue * 100) / 100;
+      return `Rp${rounded.toLocaleString(`id-ID`, { minimumFractionDigits: rounded % 1 === 0 ? 0 : 2, maximumFractionDigits: 2 })} Miliar`;
+    }
+
+    function selectFlowStep(idx) {
+      activeFlowStep = idx;
+      const buttons = document.querySelectorAll(`.flow-step-btn`);
+      buttons.forEach(function (btn, i) {
+        btn.setAttribute(`aria-pressed`, i === idx ? `true` : `false`);
+      });
+      renderFlowDetail();
+    }
+
+    function renderFlowDetail() {
+      const container = document.getElementById(`flow-detail`);
+      if (!container) return;
+      const item = FLOW_STEPS[activeFlowStep];
+      if (!item) return;
+
+      container.innerHTML = `
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-sm);">
+          <span class="tag tag-petrol">Tahap ${item.num} • ${item.pasal}</span>
+        </div>
+        <h3 class="subhead" style="margin:0;">${item.title}</h3>
+        <blockquote class="flow-quote">${item.quote}</blockquote>
+        <div>
+          <span class="figure-label" style="display:block; margin-bottom:var(--space-xs);">Relevansi Langsung bagi FABA</span>
+          <p class="prose" style="font-size:0.96875rem;">${item.kaitanFaba}</p>
+        </div>
+        <div class="flow-meta-grid">
+          <div class="flow-meta-box">
+            <span class="figure-label" style="display:block;">Subjek / Pelaksana</span>
+            <span style="font-size:0.875rem; font-weight:600; color:var(--on-surface);">${item.subjek}</span>
+          </div>
+          <div class="flow-meta-box">
+            <span class="figure-label" style="display:block;">Dasar Pasal</span>
+            <span style="font-size:0.875rem; font-weight:600; color:var(--secondary);">${item.pasal} UU 30/2009</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function selectJurisdiction(key) {
+      activeJurisdiction = key;
+      const btns = document.querySelectorAll(`[data-jur]`);
+      btns.forEach(function (btn) {
+        btn.setAttribute(`aria-pressed`, btn.dataset.jur === key ? `true` : `false`);
+      });
+      renderJurisdiction();
+    }
+
+    function renderJurisdiction() {
+      const panel = document.getElementById(`jurisdiction-panel`);
+      if (!panel) return;
+      const data = JURISDICTIONS[activeJurisdiction];
+      if (!data) return;
+
+      const cellsHtml = data.items.map(function (cell) {
+        return `
+          <div class="jurisdiction-cell">
+            <span class="figure-label">${cell.label}</span>
+            <span style="font-size:0.9375rem; line-height:1.5; color:var(--on-surface);">${cell.value}</span>
+          </div>
+        `;
+      }).join(``);
+
+      panel.innerHTML = `
+        <div class="jurisdiction-header">
+          <div>
+            <span class="tag">${data.badge}</span>
+            <h3 class="subhead" style="margin-top:var(--space-sm); margin-bottom:0;">${data.title}</h3>
+          </div>
+          <div style="text-align:left;">
+            <span class="figure-label" style="display:block;">Otoritas Penanggung Jawab</span>
+            <span style="font-weight:600; color:var(--secondary); font-size:0.9375rem;">${data.authority}</span>
+          </div>
+        </div>
+        <div class="jurisdiction-cols">
+          ${cellsHtml}
+        </div>
+      `;
+    }
+
+    function setSanctionSubject(subj) {
+      sanctionSubject = subj;
+      const btnOrang = document.getElementById(`btn-subj-orang`);
+      const btnBadan = document.getElementById(`btn-subj-badan`);
+      if (btnOrang) btnOrang.setAttribute(`aria-pressed`, subj === `orang` ? `true` : `false`);
+      if (btnBadan) btnBadan.setAttribute(`aria-pressed`, subj === `badan` ? `true` : `false`);
+      renderSanctions();
+    }
+
+    function filterSanctions(cat) {
+      sanctionFilter = cat;
+      renderSanctions();
+    }
+
+    function selectSanctionRow(id) {
+      activeSanctionId = id;
+      renderSanctions();
+    }
+
+    function renderSanctions() {
+      const barsEl = document.getElementById(`sanction-bars`);
+      const detailEl = document.getElementById(`sanction-detail`);
+      if (!barsEl || !detailEl) return;
+
+      const filtered = SANCTIONS.filter(function (s) {
+        return sanctionFilter === `all` || s.category === sanctionFilter;
+      });
+
+      const isCorp = sanctionSubject === `badan`;
+      const multiplier = isCorp ? (4 / 3) : 1;
+      const maxScale = 5.0 * (4 / 3);
+
+      const existsInFiltered = filtered.some(function (s) { return s.id === activeSanctionId; });
+      if (!existsInFiltered && filtered.length > 0) {
+        activeSanctionId = filtered[0].id;
+      }
+
+      barsEl.innerHTML = filtered.map(function (s) {
+        const fine = s.baseFineMiliar * multiplier;
+        const pct = Math.min(100, Math.round((fine / maxScale) * 100));
+        const isPressed = s.id === activeSanctionId ? `true` : `false`;
+        return `
+          <button type="button" class="sanction-row" aria-pressed="${isPressed}" onclick="selectSanctionRow('${s.id}')">
+            <div>
+              <span class="index-num" style="display:block;">${s.pasal}</span>
+              <span style="font-weight:600; font-size:0.9375rem; line-height:1.35; display:block;">${s.title}</span>
+            </div>
+            <div class="bar-track" aria-hidden="true">
+              <div class="bar-fill ${isCorp ? `is-corp` : ``}" style="width:${pct}%;"></div>
+            </div>
+            <span class="bar-amount">${formatRupiahMiliar(fine)}</span>
+          </button>
+        `;
+      }).join(``);
+
+      const selected = SANCTIONS.find(function (s) { return s.id === activeSanctionId; }) || filtered[0];
+      if (!selected) return;
+
+      const baseStr = formatRupiahMiliar(selected.baseFineMiliar);
+      const corpStr = formatRupiahMiliar(selected.baseFineMiliar * (4 / 3));
+
+      detailEl.innerHTML = `
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-sm);">
+          <span class="tag ${isCorp ? `tag-error` : `tag-petrol`}">${selected.pasal} • Pidana Penjara ${selected.prison}</span>
+          <span class="dossier-meta">${isCorp ? `Denda Badan Usaha (+1/3): ${corpStr} (dasar ${baseStr})` : `Denda Dasar Perseorangan: ${baseStr}`}</span>
+        </div>
+        <h3 class="subhead" style="margin:var(--space-xs) 0 0;">${selected.title}</h3>
+        <p class="prose" style="max-width:none; font-size:0.96875rem;">${selected.summary}</p>
+      `;
+    }
+
+    function toggleCheckItem(id) {
+      if (checkedIds.has(id)) {
+        checkedIds.delete(id);
+      } else {
+        checkedIds.add(id);
+      }
+      renderChecklist();
+    }
+
+    function resetChecklist(btn) {
+      if (checkedIds.size === 0) return;
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Klik lagi untuk konfirmasi atur ulang`;
+        return;
+      }
+      checkedIds.clear();
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `Atur Ulang Daftar`;
+      }
+      renderChecklist();
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById(`checklist-container`);
+      const progressText = document.getElementById(`check-progress-text`);
+      const resetBtn = document.getElementById(`btn-reset-checks`);
+      if (!container || !progressText) return;
+
+      progressText.textContent = `${checkedIds.size} dari ${CHECKLIST_ITEMS.length} butir terpenuhi`;
+      if (resetBtn && checkedIds.size === 0) {
+        resetBtn.dataset.armed = `false`;
+        resetBtn.textContent = `Atur Ulang Daftar`;
+      }
+
+      container.innerHTML = CHECKLIST_ITEMS.map(function (item) {
+        const checked = checkedIds.has(item.id);
+        return `
+          <label class="check-row ${checked ? `is-checked` : ``}" for="${item.id}">
+            <input type="checkbox" class="check-box" id="${item.id}" ${checked ? `checked` : ``} onchange="toggleCheckItem('${item.id}')">
+            <div>
+              <span style="font-weight:600; font-size:1rem; display:block; color:var(--on-surface);">${item.title}</span>
+              <span style="font-size:0.9rem; color:var(--on-surface-variant); display:block; margin-top:4px; line-height:1.5;">${item.desc}</span>
+            </div>
+            <span class="tag ${checked ? `tag-positive` : `tag-petrol`}">${item.pasal}</span>
+          </label>
+        `;
+      }).join(``);
+    }
+
+    function initRevealObserver() {
+      const sections = document.querySelectorAll(`.reveal-section`);
+      if (!(`IntersectionObserver` in window)) {
+        sections.forEach(function (s) { s.classList.add(`is-visible`); });
+        return;
+      }
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add(`is-visible`);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      sections.forEach(function (s) { observer.observe(s); });
+    }
+
+    document.addEventListener(`DOMContentLoaded`, function () {
+      renderFlowDetail();
+      renderJurisdiction();
+      renderSanctions();
+      renderChecklist();
+      initRevealObserver();
+    });
+  </script>
+</body>
+</html>
