@@ -24,9 +24,10 @@ apa pun. File yang sama disimpan di repo `FaBa-Indonesia` dan `FaBa-Indramayu`.
 
 ## 3. Situs utama (FaBa-Indonesia)
 
-- Statis: `index.html`, `assets/`, `pp22tahun2021/index.html`, `uu30tahun2009/index.html`, `CNAME`.
+- Statis: `index.html`, `assets/`, `pp22tahun2021/index.html`, `uu30tahun2009/index.html`, `lhk19tahun2021/index.html`,
+  `assets/vendor/chart-4.5.1.umd.min.js` (Chart.js self-host, MIT), `CNAME`.
 - **Penting:** `.github/workflows/pages.yml` hanya menyalin path yang didaftar
-  (`cp -r index.html assets pp22tahun2021 uu30tahun2009 _site/`). Folder baru **wajib** ditambahkan
+  (`cp -r index.html assets pp22tahun2021 uu30tahun2009 lhk19tahun2021 _site/`). Folder baru **wajib** ditambahkan
   di sana, kalau tidak hasilnya 404 (pernah terjadi: PR #8 → diperbaiki PR #9).
 - `/pp22tahun2021/` berisi rangkuman PP 22/2021 (isi sudah dicek terhadap teks PP:
   Pasal 453, 466, 469, 515–517).
@@ -40,6 +41,12 @@ apa pun. File yang sama disimpan di repo `FaBa-Indonesia` dan `FaBa-Indramayu`.
     Rumusan baru per pasal (terutama Pasal 5 kewenangan dan perizinan/IUPTL) **belum dicek**.
   - Kutipan pasal **belum dicocokkan** dengan naskah resmi (JDIH ESDM diblokir dari sesi cloud).
     Perlu PDF UU 30/2009 dari pemilik.
+- `/lhk19tahun2021/` berisi ringkasan Permen LHK 19/2021 (dari file pemilik; Google Fonts dihapus,
+  Chart.js dipindah dari CDN ke `assets/vendor/`). Kartu timeline "Permen LHK No. 19 Tahun 2021" di `#regulasi`
+  (di bawah PP 22/2021) menaut ke sana. Angka-angka sudah dicocokkan dengan PDF Permen (Pasal 10, 13, 14, 28,
+  37, 38, 44, 45, 47, Lampiran I). Dua koreksi: larangan Pasal 45 huruf d ditulis sesuai naskah ("di fasilitas
+  tempat pemrosesan akhir") dan ditambah catatan bahwa Pasal 4 ayat (6) dan Lampiran I hanya untuk
+  pengurangan limbah non-B3 secara termal, bukan emisi PLTU.
 - File catatan ini: `PortalWebFBIpart1.MD` + `CLAUDE.md` (satu baris `@PortalWebFBIpart1.MD`) di kedua repo (PR #11).
 - PR terakhir yang di-merge: #8, #9, #10, #11, #12.
 
